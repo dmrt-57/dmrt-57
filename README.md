@@ -2,9 +2,9 @@
 
 **Bilişim Teknolojileri Teknisyeni | Network & Data Center**
 
-Türk Telekom projesinde VDSL, GPON ve fiber altyapılarında saha teknisyeni olarak çalışıyorum. Öncesinde HP, Dell ve Lenovo yetkili servisinde sunucu bakımı ve donanım onarımı yaptım. Boş zamanlarımda ev laboratuvarımda **sanallaştırma, ağ ve izleme** projeleri kurup burada belgeliyorum. Şu an **CCNA**'ya hazırlanıyorum.
+Türk Telekom projesinde VDSL, GPON ve fiber altyapılarında saha teknisyeni olarak çalıştım. Öncesinde HP, Dell ve Lenovo yetkili servisinde sunucu bakımı ve donanım onarımı yaptım. Boş zamanlarımda ev laboratuvarımda **sanallaştırma, ağ ve izleme** projeleri kurup burada belgeliyorum. Şu an **CCNA**'ya hazırlanıyorum.
 
-📍 İstanbul · 🎯 Data Center Teknisyeni, NOC, Junior Network ve IT Destek pozisyonlarına açığım
+📍 İstanbul · 🎯 Data Center Teknisyeni, NOC, Junior Network ve IT Destek pozisyonlarına açığım, hemen başlayabilirim
 
 ---
 
